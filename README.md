@@ -10,6 +10,7 @@ Especialista en **Infraestructura, VoIP y Ciberseguridad** con más de 10 años 
   - **Instructor AWS Academy:** Cloud Foundations & Architecture.
 - 🎤 **Speaker:** Realicé el taller de **"Ethical Hacking"** para el track de Ciberseguridad en el **CiTT Duoc UC 2024** (Centro de Innovación y Transferencia Tecnológica).
 - 🎓 **Formación Profesional:**
+  - **Ingeniero en Conectividad y Redes:** (Instituto Profesional Duoc UC).
   - **Consultor en Seguridad Informática IT: Ethical Hacking** (INESEM Business School).
   - **Diplomado en Ciberseguridad** (Universidad Autónoma de Chile).
 
